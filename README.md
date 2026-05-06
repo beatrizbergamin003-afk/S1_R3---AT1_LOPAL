@@ -145,3 +145,19 @@ Foi usado um laço para multiplicar o número de 1 até 10.
 
 <hr>
 
+<h2>Conclusão</h2>
+<p>
+Ao longo desses exercícios, deu pra perceber como a lógica de programação vai ficando mais clara com a prática. 
+No começo parece meio complicado, mas conforme vamos testando, errando e corrigindo, tudo começa a fazer mais sentido.
+</p>
+
+<p>
+Cada atividade ajudou a treinar uma parte diferente, como repetição, condições e organização de dados. 
+Mesmo os exercícios mais simples foram importantes pra reforçar a base.
+</p>
+
+<p>
+No geral, foi um bom treino e serviu pra ganhar mais confiança na hora de programar. 
+Com essa base, fica muito mais fácil continuar evoluindo e encarar desafios mais difíceis depois.
+</p>
+
